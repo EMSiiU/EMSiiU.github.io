@@ -1,44 +1,228 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
->
-    
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emilio Abel Zúñiga Cruz — CV</title>
+<meta name="description" content="Estudiante de Ingeniería en Sistemas Computacionales enfocado en Análisis de Datos, Big Data y Cloud Computing.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/0.9.4/css/bulma.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root{ --accent:#0F8B8D; }
+  body{ background:#F7F8F6; }
+  .accent{ color:var(--accent); }
+  .section-title{
+    font-weight:700;
+    border-bottom:2px solid var(--accent);
+    padding-bottom:6px;
+    margin-bottom:1rem;
+    display:inline-block;
+  }
+  .entry + .entry{ margin-top:1.1rem; }
+  .entry-head{ margin-bottom:0.15rem; }
+  .entry-date{ color:#8a8a8a; font-size:0.9rem; white-space:nowrap; }
+  .tag.is-data{ background:#e6f4f4; color:var(--accent); }
+  .tag.is-soft{ background:#fdf1e2; color:#9c6a1a; }
+  .cv-card{ background:#fff; border-radius:10px; padding:2.2rem 2.5rem; box-shadow:0 1px 3px rgba(0,0,0,0.06); }
+  .profile-photo{
+    width:110px; height:110px; border-radius:50%; object-fit:cover;
+    border:3px solid var(--accent); margin-bottom:0.9rem;
+  }
+
+  .mb-1 {
+    margin-bottom: 1.75rem !important;
+  }
+
+  @media print{
+    body{ background:#fff; }
+    .cv-card{ box-shadow:none; padding:0; }
+    .no-print{ display:none; }
+  }
+  @media (max-width:768px){
+    .cv-card{ padding:1.4rem; }
+  }
+</style>
 </head>
 <body>
-    <h1>Titulo</h1>
-    <aside class="menu">
-  <p class="menu-label">General</p>
-  <ul class="menu-list">
-    <li><a>Dashboard</a></li>
-    <li><a>Customers</a></li>
-  </ul>
-  <p class="menu-label">Administration</p>
-  <ul class="menu-list">
-    <li><a>Team Settings</a></li>
-    <li>
-      <a class="is-active">Manage Your Team</a>
-      <ul>
-        <li><a>Members</a></li>
-        <li><a>Plugins</a></li>
-        <li><a>Add a member</a></li>
-      </ul>
-    </li>
-    <li><a>Invitations</a></li>
-    <li><a>Cloud Storage Environment Settings</a></li>
-    <li><a>Authentication</a></li>
-  </ul>
-  <p class="menu-label">Transactions</p>
-  <ul class="menu-list">
-    <li><a>Payments</a></li>
-    <li><a>Transfers</a></li>
-    <li><a>Balance</a></li>
-  </ul>
-</aside>
+
+<section class="section">
+  <div class="container" style="max-width:960px;">
+    <div class="cv-card">
+
+      <div class="has-text-centered mb-5">
+        <img class="profile-photo" src="profile.jpg" alt="Foto de Emilio Abel Zúñiga Cruz">
+        <h1 class="title is-2 mb-1">Emilio Abel Zúñiga Cruz</h1>
+        <p class="subtitle is-6 accent has-text-weight-semibold mb-3">
+          Análisis de Datos · Big Data · Cloud Computing
+        </p>
+        <div class="is-flex is-flex-wrap-wrap is-justify-content-center" style="gap:0 1.2rem; font-size:0.92rem;">
+          <span><i class="fas fa-location-dot accent"></i> Celaya, Guanajuato, México</span>
+          <span><i class="fas fa-phone accent"></i> 461 150 0509</span>
+          <span><a href="mailto:emizc2004@gmail.com"><i class="fas fa-envelope accent"></i> emizc2004@gmail.com</a></span>
+          <span><a href="mailto:22030108@itcelaya.edu.mx"><i class="fas fa-envelope accent"></i> 22030108@itcelaya.edu.mx</a></span>
+          <span><a href="https://github.com/EMSiiU" target="_blank" rel="noopener"><i class="fab fa-github accent"></i> github.com/EMSiiU</a></span>
+        </div>
+      </div>
+      <hr>
+
+      <div class="mb-5">
+        <h2 class="section-title">Perfil</h2>
+        <p>Estudiante de Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de Celaya (TecNM) con especialidad en Inteligencia de Datos y Plataformas en la Nube. Enfocado en el área de análisis de datos, Big Data y cómputo en la nube.</p>
+      </div>
+
+      <div class="mb-5">
+        <h2 class="section-title">Educación</h2>
+        <div class="entry">
+          <div class="entry-head is-flex is-justify-content-space-between is-align-items-baseline">
+            <span class="has-text-weight-semibold">Instituto Tecnológico de Celaya (TecNM)</span>
+            <span class="entry-date">2022 – Actualidad</span>
+          </div>
+          <p class="is-italic">Ingeniería en Sistemas Computacionales — Especialidad en Inteligencia de Datos y Plataformas en la Nube</p>
+        </div>
+      </div>
+
+      <div class="mb-5">
+        <h2 class="section-title">Experiencia académica y servicio social</h2>
+
+        <div class="entry">
+          <div class="entry-head is-flex is-justify-content-space-between is-align-items-baseline">
+            <span class="has-text-weight-semibold">Servicio Social — Administración de Clústeres y Supercómputo | CRODE</span>
+            <span class="entry-date">2026</span>
+          </div>
+          <p>Colaboré en el proyecto de administración de clústeres de cómputo y supercómputo del centro, encargándome de tareas de configuración, monitoreo y optimización de recursos distribuidos. De manera paralela, desarrollé e implementé redes neuronales dentro de ese mismo entorno de cómputo distribuido, aplicando fundamentos de cómputo de alto rendimiento (HPC) al entrenamiento de modelos de aprendizaje profundo.</p>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head is-flex is-justify-content-space-between is-align-items-baseline">
+            <span class="has-text-weight-semibold">Docencia y Asesoría en Matemáticas</span>
+            <span class="entry-date">2021 – presente</span>
+          </div>
+          <p>Instructor de Matemáticas en Kumon Las Fuentes (2021–2022) y, de manera paralela, asesor académico independiente (2021–presente), apoyando a estudiantes de distintos niveles en la comprensión de conceptos y resolución de problemas. Desarrollé razonamiento lógico, disciplina, comunicación efectiva y manejo de actividades administrativas.</p>
+        </div>
+      </div>
+
+      <div class="mb-5">
+        <h2 class="section-title">Proyectos académicos importantes</h2>
+
+        <div class="entry">
+          <div class="entry-head is-flex is-justify-content-space-between is-align-items-baseline">
+            <span class="has-text-weight-semibold">Análisis Predictivo de Fútbol con Big Data en AWS</span>
+            <span class="entry-date">2026</span>
+          </div>
+          <p>Proyecto de Big Data para el análisis de datos de fútbol y la predicción de resultados entre equipos, desarrollado íntegramente sobre AWS Academy utilizando Amazon S3 como data lake principal. Integra información de tres fuentes públicas (API-Football, Football-Data.org y Transfermarkt), combinando procesamiento distribuido con modelos de Machine Learning para predecir el resultado de un partido (victoria local, victoria visitante o empate), con los pronósticos expuestos mediante una aplicación web.</p>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head is-flex is-justify-content-space-between is-align-items-baseline">
+            <span class="has-text-weight-semibold">Red Social Web Funcional</span>
+            <span class="entry-date">2025</span>
+          </div>
+          <p>Sistema web desarrollado con Laravel, Bootstrap, HTML, CSS, JavaScript y MySQL, con arquitectura cliente-servidor e implementación en entorno en la nube.</p>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head is-flex is-justify-content-space-between is-align-items-baseline">
+            <span class="has-text-weight-semibold">Analizador Léxico y Sintáctico del Lenguaje Java</span>
+            <span class="entry-date">2025</span>
+          </div>
+          <p>Proyecto desarrollado en Python utilizando autómatas finitos y gramáticas formales, aplicando fundamentos teóricos de compiladores.</p>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head is-flex is-justify-content-space-between is-align-items-baseline">
+            <span class="has-text-weight-semibold">Task Manager — Aplicación de escritorio</span>
+            <span class="entry-date">2024</span>
+          </div>
+          <p>Desarrollo en Java con interfaz gráfica y conexión a base de datos relacional, implementando el patrón MVC para gestión estructurada de información.</p>
+        </div>
+      </div>
+
+      <div class="mb-5">
+        <h2 class="section-title">Conocimientos técnicos</h2>
+
+        <div class="columns is-multiline">
+          <div class="column is-6">
+            <p class="has-text-weight-semibold mb-2">Big Data y Cloud Computing</p>
+            <div class="tags">
+              <span class="tag is-data">AWS (S3, AWS Academy)</span>
+              <span class="tag is-data">Machine Learning</span>
+              <span class="tag is-data">Procesamiento distribuido</span>
+              <span class="tag is-data">Data Lake</span>
+            </div>
+          </div>
+          <div class="column is-6">
+            <p class="has-text-weight-semibold mb-2">HPC y Clústeres</p>
+            <div class="tags">
+              <span class="tag is-data">Administración de clústeres</span>
+              <span class="tag is-data">Supercómputo</span>
+              <span class="tag is-data">Cómputo distribuido</span>
+            </div>
+          </div>
+          <div class="column is-6">
+            <p class="has-text-weight-semibold mb-2">Lenguajes de programación</p>
+            <div class="tags">
+              <span class="tag">Java</span><span class="tag">Python</span>
+              <span class="tag">JavaScript</span><span class="tag">PHP</span>
+              <span class="tag">SQL</span>
+            </div>
+          </div>
+          <div class="column is-6">
+            <p class="has-text-weight-semibold mb-2">Bases de datos</p>
+            <div class="tags">
+              <span class="tag">MySQL</span><span class="tag">PostgreSQL</span>
+              <span class="tag">SQL Server</span>
+            </div>
+          </div>
+          <div class="column is-6">
+            <p class="has-text-weight-semibold mb-2">Herramientas de desarrollo</p>
+            <div class="tags">
+              <span class="tag">VS Code</span><span class="tag">IntelliJ IDEA</span>
+              <span class="tag">PyCharm</span><span class="tag">WebStorm</span>
+              <span class="tag">DataGrip</span>
+            </div>
+          </div>
+          <div class="column is-6">
+            <p class="has-text-weight-semibold mb-2">Control de versiones</p>
+            <div class="tags">
+              <span class="tag">Git</span><span class="tag">GitHub</span>
+            </div>
+          </div>
+          <div class="column is-12">
+            <p class="has-text-weight-semibold mb-2">Frameworks y tecnologías</p>
+            <div class="tags">
+              <span class="tag">Laravel</span><span class="tag">React</span>
+              <span class="tag">Bootstrap</span><span class="tag">HTML</span>
+              <span class="tag">CSS</span><span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mb-5">
+        <h2 class="section-title">Habilidades</h2>
+        <div class="tags">
+          <span class="tag is-soft">Razonamiento matemático y lógico</span>
+          <span class="tag is-soft">Análisis y resolución de problemas</span>
+          <span class="tag is-soft">Investigación y aprendizaje autónomo</span>
+          <span class="tag is-soft">Documentación técnica</span>
+          <span class="tag is-soft">Organización y responsabilidad</span>
+          <span class="tag is-soft">Trabajo en equipo</span>
+          <span class="tag is-soft">Comunicación académica</span>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="section-title">Idiomas</h2>
+        <p>Español (nativo) &nbsp;·&nbsp; Inglés (Avanzado, C1)</p>
+      </div>
+
+    </div>
+
+    <p class="has-text-centered has-text-grey no-print" style="font-size:0.8rem; margin-top:1rem;">
+      Última actualización: 2026
+    </p>
+  </div>
+</section>
+
 </body>
 </html>
